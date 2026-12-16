@@ -1,0 +1,7 @@
+<section class="page-body">
+  <h1 class="kicker">{{ page.title | escape }}</h1>
+  <div class="rte prose">{{ page.content }}</div>
+  {%- if page.cta_url != blank -%}
+    <a class="button" href="{{ page.cta_url }}">{{ page.cta_label }}</a>
+  {%- endif -%}
+</section>

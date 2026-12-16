@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "title": "Gia&Nor — Custom Kufic name necklaces in solid 18k gold",
+    "description": "A necklace built from your name. Solid 18k gold in geometric Kufic lettering, made to order in Stockholm. Send a request for a personal sketch and quote.",
+    "og_locale": "en_GB"
+  },
+  "general": {
+    "skip_to_content": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "main_navigation": "Main navigation",
+    "language": "Language",
+    "optional": "optional",
+    "image_placeholder": "Image to be added",
+    "logo_alt": "Gia&Nor"
+  },
+  "nav": {
+    "pieces": "Selected Pieces",
+    "lettering": "Kufic Lettering",
+    "process": "The Process",
+    "materials": "Materials",
+    "information": "Information",
+    "request": "Start a request"
+  },
+  "hero": {
+    "heading": "A necklace built from your name.",
+    "subheading": "Custom 18k gold, made to order in Stockholm.",
+    "cta": "Start a request on WhatsApp",
+    "image_label": "Hero image: one necklace",
+    "cta_short": "Start a request"
+  },
+  "pieces": {
+    "heading": "Selected Pieces",
+    "intro": "Three names, three pendants. Each form is drawn once, for one person.",
+    "piece_1": "Piece 01",
+    "piece_2": "Piece 02",
+    "piece_3": "Piece 03",
+    "caption": "Solid 18k gold"
+  },
+  "lettering": {
+    "heading": "Kufic Lettering",
+    "body": "Square Kufic is one of the oldest forms of Arabic script: letters built from straight lines and right angles, set on a grid. We draw your name in this geometry, letter by letter, until it holds together as one shape — a pendant you can read.",
+    "note": "Before anything is made, your sketch shows exactly how your letters become the pendant.",
+    "image_label": "Sketch: from letters to pendant"
+  },
+  "process": {
+    "heading": "The Process",
+    "step_1_title": "Send your name",
+    "step_1_body": "Write to us on WhatsApp, or leave your details, with the name or word you want.",
+    "step_2_title": "Sketch and quote",
+    "step_2_body": "We reply with a personal sketch and an individual quote. Two design changes are included.",
+    "step_3_title": "Approval",
+    "step_3_body": "Once you approve the design and the quote, we confirm the order and send you a secure payment link.",
+    "step_4_title": "Made in Stockholm",
+    "step_4_body": "Your necklace is made to order in Stockholm in about ten days after approval and payment, then shipped with its certificate."
+  },
+  "materials": {
+    "heading": "Materials & Craftsmanship",
+    "body": "Solid 18k gold, never plated. Each pendant is made from your approved sketch and finished in Stockholm.",
+    "options": "Diamonds and enamel can be added as options.",
+    "certificate": "Every necklace comes with a certificate.",
+    "image_label": "Detail: gold and finish"
+  },
+  "info": {
+    "heading": "Practical Information",
+    "material_label": "Material",
+    "material_value": "Solid 18k gold",
+    "production_label": "Production",
+    "production_value": "Made to order in Stockholm",
+    "leadtime_label": "Lead time",
+    "leadtime_value": "About ten days after approval and payment",
+    "options_label": "Options",
+    "options_value": "Diamonds and enamel",
+    "certificate_label": "Certificate",
+    "certificate_value": "Included with every necklace",
+    "shipping_label": "Shipping",
+    "shipping_value": "International shipping available",
+    "price_label": "Price",
+    "price_value": "Individual quote for each piece",
+    "changes_label": "Design changes",
+    "changes_value": "Two included",
+    "ordering_label": "Ordering",
+    "ordering_value": "Order and payment are handled separately once you have approved the design and quote.",
+    "nonbinding": "A request is not a binding order and carries no obligation to pay."
+  },
+  "request": {
+    "heading": "Start a request",
+    "intro": "Send us the name or word on WhatsApp. We reply with a sketch and a quote, and take it from there with you.",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "word": "Name or word for the pendant",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "privacy_html": "We use your details only to answer your request. They are not shared or used for marketing. If you write to us on WhatsApp, the conversation is also processed by WhatsApp (Meta) under its own terms. Read our <a href=\"{{ url }}\">privacy policy</a>.",
+    "nonbinding": "A request is not a binding order and carries no obligation to pay.",
+    "success_heading": "Thank you.",
+    "success_body": "We have received your request and will contact you the way you chose, with your sketch and quote.",
+    "error_summary": "Your request could not be sent. Please check the highlighted fields and try again.",
+    "error_required": "Please fill in this field.",
+    "error_email": "Please enter a valid email address.",
+    "error_choice": "Please choose an option.",
+    "error_server": "Your request could not be sent. Please try again in a moment.",
+    "preview_notice": "Preview only: in the live shop, this form sends the request to Gia&Nor.",
+    "whatsapp_cta": "Write to us on WhatsApp",
+    "email_html": "Or email <a href=\"mailto:{{ email }}\" dir=\"ltr\"><bdi>{{ email }}</bdi></a>.",
+    "form_heading": "Prefer not to chat?",
+    "form_intro": "Leave the name and your details, and we will contact you the way you prefer.",
+    "contact_via": "Contact me via",
+    "via_email": "Email",
+    "via_whatsapp": "WhatsApp",
+    "via_phone": "Phone",
+    "error_phone": "Please add a phone number so we can reach you that way."
+  },
+  "footer": {
+    "city": "Stockholm",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "instagram": "Instagram",
+    "rights": "All rights reserved.",
+    "explore": "Explore",
+    "contact_heading": "Contact",
+    "language": "Language"
+  },
+  "notice": {
+    "heading": "Gia&Nor makes one piece: a necklace built from your name.",
+    "body": "Each necklace is made to order after a personal sketch and quote.",
+    "cta": "Start a request",
+    "not_found": "This page could not be found."
+  },
+  "password": {
+    "heading": "Opening soon.",
+    "enter": "Enter with password",
+    "password": "Password",
+    "submit": "Enter"
+  },
+  "aside": {
+    "tagline": "Name necklaces in solid 18k gold, drawn in Kufic lettering. Made to order in Stockholm.",
+    "copyright": "© {{ year }} Gia&Nor"
+  },
+  "whatsapp": {
+    "message": "Hello Gia&Nor, I'd like a necklace with the name: "
+  },
+  "banner": {
+    "caption": "Made to order in Stockholm",
+    "image_label": "Necklace, full width"
+  },
+  "privacy_page": {
+    "title": "Privacy policy",
+    "description": "How Gia&Nor handles the personal data you share when you start a request.",
+    "updated": "Last updated: {{ date }}",
+    "body_html": "<p>This policy explains how Gia&amp;Nor handles personal data when you visit this website or start a request for a necklace.</p>\n<h2>Who is responsible</h2>\n<p>Gia&amp;Nor, Stockholm, Sweden, is responsible for your personal data. Contact: {{ contact }}.</p>\n<h2>What we collect</h2>\n<p>When you use the request form we receive the name or word you want on the pendant, your email address, your phone number if you give it, how you want to be contacted and the language of the page. If you contact us on WhatsApp or by email, we receive what you write and your number or address.</p>\n<h2>Why, and on what legal basis</h2>\n<p>We use the data only to answer your request, send you a sketch and a quote, and, if you order, to make and deliver your necklace. The legal basis is steps taken at your request before entering into a contract, and the contract itself (GDPR article 6.1 b). We do not use your data for marketing and we do not sell it.</p>\n<h2>Who processes the data</h2>\n<p>We use a few providers that process data on our behalf: Cloudflare (website hosting and spam protection of the form) and Resend (delivery of form requests to our inbox). If you write to us on WhatsApp, the conversation is also processed by WhatsApp (Meta) under its own terms. Some of these providers may transfer data outside the EU/EEA, protected by the EU standard contractual clauses or the EU–US Data Privacy Framework.</p>\n<h2>How long we keep it</h2>\n<p>If no order follows, we delete your request within 12 months. If you order, we keep what accounting and consumer law require.</p>\n<h2>Cookies</h2>\n<p>This website does not use cookies for tracking or advertising. The spam protection on the form (Cloudflare Turnstile) may use strictly necessary technical data to tell people from bots.</p>\n<h2>Your rights</h2>\n<p>You may ask for access to, correction of or deletion of your data, object to or restrict processing, and ask for data portability. Contact us at {{ contact }}. You can also complain to the Swedish Authority for Privacy Protection (IMY), imy.se.</p>",
+    "contact_fallback": "the email address shown on this website"
+  }
+}

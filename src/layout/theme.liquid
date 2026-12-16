@@ -1,0 +1,35 @@
+{%- liquid
+  assign lang = request.locale.iso_code
+  assign dir = 'ltr'
+  if lang == 'ar'
+    assign dir = 'rtl'
+  endif
+-%}
+<!doctype html>
+<html lang="{{ lang }}" dir="{{ dir }}" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    {%- render 'meta-tags' -%}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    {%- if lang == 'ar' -%}
+      {{ 'plex-arabic-400.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
+    {%- endif -%}
+    {%- render 'font-styles' -%}
+    {{ 'base.css' | asset_url | stylesheet_tag }}
+    <script>document.documentElement.classList.replace('no-js','js');</script>
+    <script src="{{ 'theme.js' | asset_url }}" defer></script>
+    {%- if template.name == 'index' and site.turnstile_site_key != blank -%}
+      <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    {%- endif -%}
+  </head>
+  <body class="template-{{ template.name }}">
+    <a class="skip-link" href="#main">{{ 'general.skip_to_content' | t }}</a>
+    {% section 'site-header' %}
+    <main id="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+    {% section 'site-footer' %}
+  </body>
+</html>

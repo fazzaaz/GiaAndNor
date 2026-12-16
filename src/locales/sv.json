@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "title": "Gia&Nor — Namnhalsband i kufisk skrift i massivt 18 karat guld",
+    "description": "Ett halsband byggt av ditt namn. Massivt 18 karat guld i geometrisk kufisk skrift, tillverkat på beställning i Stockholm. Skicka en förfrågan och få en personlig skiss och offert.",
+    "og_locale": "sv_SE"
+  },
+  "general": {
+    "skip_to_content": "Hoppa till innehållet",
+    "menu": "Meny",
+    "close": "Stäng",
+    "main_navigation": "Huvudmeny",
+    "language": "Språk",
+    "optional": "valfritt",
+    "image_placeholder": "Bild läggs till",
+    "logo_alt": "Gia&Nor"
+  },
+  "nav": {
+    "pieces": "Utvalda verk",
+    "lettering": "Kufisk skrift",
+    "process": "Processen",
+    "materials": "Material",
+    "information": "Information",
+    "request": "Skicka en förfrågan"
+  },
+  "hero": {
+    "heading": "Ett halsband byggt av ditt namn.",
+    "subheading": "Skräddarsytt i 18 karat guld, tillverkat på beställning i Stockholm.",
+    "cta": "Skicka en förfrågan via WhatsApp",
+    "image_label": "Huvudbild: ett halsband",
+    "cta_short": "Skicka en förfrågan"
+  },
+  "pieces": {
+    "heading": "Utvalda verk",
+    "intro": "Tre namn, tre hängen. Varje form ritas en gång, för en person.",
+    "piece_1": "Verk 01",
+    "piece_2": "Verk 02",
+    "piece_3": "Verk 03",
+    "caption": "Massivt 18 karat guld"
+  },
+  "lettering": {
+    "heading": "Kufisk skrift",
+    "body": "Kvadratisk kufisk skrift är en av de äldsta formerna av arabisk skrift: bokstäver byggda av raka linjer och räta vinklar, satta på ett rutnät. Vi ritar ditt namn i den geometrin, bokstav för bokstav, tills det håller ihop som en enda form – ett hänge som går att läsa.",
+    "note": "Innan något tillverkas visar skissen exakt hur dina bokstäver blir hänget.",
+    "image_label": "Skiss: från bokstäver till hänge"
+  },
+  "process": {
+    "heading": "Processen",
+    "step_1_title": "Skicka ditt namn",
+    "step_1_body": "Skriv till oss på WhatsApp, eller lämna dina uppgifter, med namnet eller ordet du vill ha.",
+    "step_2_title": "Skiss och offert",
+    "step_2_body": "Du får en personlig skiss och en individuell offert. Två designändringar ingår.",
+    "step_3_title": "Godkännande",
+    "step_3_body": "När du har godkänt design och offert bekräftar vi beställningen och skickar en säker betalningslänk.",
+    "step_4_title": "Tillverkas i Stockholm",
+    "step_4_body": "Halsbandet tillverkas på beställning i Stockholm på cirka tio dagar efter godkännande och betalning, och skickas med sitt certifikat."
+  },
+  "materials": {
+    "heading": "Material och hantverk",
+    "body": "Massivt 18 karat guld, aldrig förgyllt. Varje hänge tillverkas från din godkända skiss och färdigställs i Stockholm.",
+    "options": "Diamanter och emalj kan läggas till som tillval.",
+    "certificate": "Varje halsband levereras med certifikat.",
+    "image_label": "Detalj: guld och finish"
+  },
+  "info": {
+    "heading": "Praktisk information",
+    "material_label": "Material",
+    "material_value": "Massivt 18 karat guld",
+    "production_label": "Tillverkning",
+    "production_value": "På beställning i Stockholm",
+    "leadtime_label": "Tillverkningstid",
+    "leadtime_value": "Cirka tio dagar efter godkännande och betalning",
+    "options_label": "Tillval",
+    "options_value": "Diamanter och emalj",
+    "certificate_label": "Certifikat",
+    "certificate_value": "Medföljer varje halsband",
+    "shipping_label": "Frakt",
+    "shipping_value": "Internationell frakt erbjuds",
+    "price_label": "Pris",
+    "price_value": "Individuell offert för varje smycke",
+    "changes_label": "Designändringar",
+    "changes_value": "Två ingår",
+    "ordering_label": "Beställning",
+    "ordering_value": "Beställning och betalning hanteras separat när du har godkänt design och offert.",
+    "nonbinding": "En förfrågan är inte en bindande beställning och medför ingen betalningsskyldighet."
+  },
+  "request": {
+    "heading": "Skicka en förfrågan",
+    "intro": "Skicka namnet eller ordet till oss på WhatsApp. Vi svarar med en skiss och en offert och tar det vidare tillsammans med dig.",
+    "email": "E-post",
+    "phone": "Telefon / WhatsApp",
+    "word": "Namn eller ord till hänget",
+    "submit": "Skicka förfrågan",
+    "sending": "Skickar…",
+    "privacy_html": "Vi använder dina uppgifter endast för att besvara din förfrågan. De delas inte och används inte för marknadsföring. Om du skriver till oss på WhatsApp behandlas samtalet också av WhatsApp (Meta) enligt deras villkor. Läs vår <a href=\"{{ url }}\">integritetspolicy</a>.",
+    "nonbinding": "En förfrågan är inte en bindande beställning och medför ingen betalningsskyldighet.",
+    "success_heading": "Tack.",
+    "success_body": "Vi har tagit emot din förfrågan och kontaktar dig på det sätt du valt, med skiss och offert.",
+    "error_summary": "Förfrågan kunde inte skickas. Kontrollera de markerade fälten och försök igen.",
+    "error_required": "Fyll i det här fältet.",
+    "error_email": "Ange en giltig e-postadress.",
+    "error_choice": "Välj ett alternativ.",
+    "error_server": "Förfrågan kunde inte skickas. Försök igen om en stund.",
+    "preview_notice": "Endast förhandsvisning: i den riktiga butiken skickas förfrågan till Gia&Nor.",
+    "whatsapp_cta": "Skriv till oss på WhatsApp",
+    "email_html": "Eller mejla <a href=\"mailto:{{ email }}\" dir=\"ltr\"><bdi>{{ email }}</bdi></a>.",
+    "form_heading": "Vill du hellre inte chatta?",
+    "form_intro": "Lämna namnet och dina uppgifter, så kontaktar vi dig på det sätt du föredrar.",
+    "contact_via": "Kontakta mig via",
+    "via_email": "E-post",
+    "via_whatsapp": "WhatsApp",
+    "via_phone": "Telefon",
+    "error_phone": "Lägg till ett telefonnummer så att vi kan nå dig på det sättet."
+  },
+  "footer": {
+    "city": "Stockholm",
+    "privacy": "Integritet",
+    "contact": "Kontakt",
+    "instagram": "Instagram",
+    "rights": "Alla rättigheter förbehållna.",
+    "explore": "Utforska",
+    "contact_heading": "Kontakt",
+    "language": "Språk"
+  },
+  "notice": {
+    "heading": "Gia&Nor gör ett enda smycke: ett halsband byggt av ditt namn.",
+    "body": "Varje halsband tillverkas på beställning efter en personlig skiss och offert.",
+    "cta": "Skicka en förfrågan",
+    "not_found": "Sidan kunde inte hittas."
+  },
+  "password": {
+    "heading": "Öppnar snart.",
+    "enter": "Gå in med lösenord",
+    "password": "Lösenord",
+    "submit": "Gå in"
+  },
+  "aside": {
+    "tagline": "Namnhalsband i massivt 18 karat guld, ritade i kufisk skrift. Tillverkade på beställning i Stockholm.",
+    "copyright": "© {{ year }} Gia&Nor"
+  },
+  "whatsapp": {
+    "message": "Hej Gia&Nor, jag vill ha ett halsband med namnet: "
+  },
+  "banner": {
+    "caption": "Tillverkat på beställning i Stockholm",
+    "image_label": "Halsband, hel bredd"
+  },
+  "privacy_page": {
+    "title": "Integritetspolicy",
+    "description": "Så hanterar Gia&Nor personuppgifterna du lämnar när du skickar en förfrågan.",
+    "updated": "Senast uppdaterad: {{ date }}",
+    "body_html": "<p>Här beskriver vi hur Gia&amp;Nor hanterar personuppgifter när du besöker webbplatsen eller skickar en förfrågan om ett halsband.</p>\n<h2>Vem som ansvarar</h2>\n<p>Gia&amp;Nor, Stockholm, är personuppgiftsansvarig. Kontakt: {{ contact }}.</p>\n<h2>Vilka uppgifter vi samlar in</h2>\n<p>När du använder formuläret får vi namnet eller ordet du vill ha på hängsmycket, din e-postadress, ditt telefonnummer om du anger det, hur du vill bli kontaktad och sidans språk. Om du kontaktar oss på WhatsApp eller via e-post får vi det du skriver och ditt nummer eller din adress.</p>\n<h2>Varför, och med vilken rättslig grund</h2>\n<p>Vi använder uppgifterna bara för att besvara din förfrågan, skicka skiss och offert och, om du beställer, tillverka och leverera ditt halsband. Den rättsliga grunden är åtgärder på din begäran innan avtal ingås, och själva avtalet (GDPR artikel 6.1 b). Vi använder inte uppgifterna för marknadsföring och säljer dem aldrig.</p>\n<h2>Vilka som behandlar uppgifterna</h2>\n<p>Vi anlitar några leverantörer som behandlar uppgifter för vår räkning: Cloudflare (drift av webbplatsen och skräppostskydd för formuläret) och Resend (leverans av förfrågningar till vår inkorg). Om du skriver till oss på WhatsApp behandlas samtalet också av WhatsApp (Meta) enligt deras villkor. Vissa leverantörer kan överföra uppgifter utanför EU/EES, skyddat av EU:s standardavtalsklausuler eller EU–US Data Privacy Framework.</p>\n<h2>Hur länge vi sparar uppgifterna</h2>\n<p>Om ingen beställning blir av raderar vi förfrågan inom 12 månader. Om du beställer sparar vi det som bokförings- och konsumentlagstiftningen kräver.</p>\n<h2>Kakor</h2>\n<p>Webbplatsen använder inga kakor för spårning eller annonsering. Skräppostskyddet i formuläret (Cloudflare Turnstile) kan använda nödvändiga tekniska uppgifter för att skilja människor från robotar.</p>\n<h2>Dina rättigheter</h2>\n<p>Du har rätt att begära tillgång till, rättelse eller radering av dina uppgifter, invända mot eller begränsa behandlingen och begära dataportabilitet. Kontakta oss på {{ contact }}. Du kan också klaga hos Integritetsskyddsmyndigheten (IMY), imy.se.</p>",
+    "contact_fallback": "e-postadressen som visas på webbplatsen"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "gianor-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/dev-server.mjs",
+    "test": "node scripts/test-function.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "liquidjs": "^10.0.0"
+  }
+}

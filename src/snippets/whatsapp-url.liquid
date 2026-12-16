@@ -1,0 +1,13 @@
+{%- comment -%}
+  Outputs the WhatsApp link with a prefilled message in the visitor's language.
+  Falls back to the short form (#request-form) when no number is configured.
+{%- endcomment -%}
+{%- liquid
+  assign wa_number = settings.whatsapp_number | remove: '+' | remove: ' ' | remove: '-' | remove: '(' | remove: ')'
+  if wa_number != blank
+    assign wa_text = 'whatsapp.message' | t | url_encode | replace: '+', '%20'
+    echo 'https://wa.me/' | append: wa_number | append: '?text=' | append: wa_text
+  else
+    echo '#request-form'
+  endif
+-%}

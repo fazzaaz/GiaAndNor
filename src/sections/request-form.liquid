@@ -1,0 +1,91 @@
+{%- liquid
+  assign privacy_url = routes.root_url | append: 'privacy/'
+  assign lang = request.locale.iso_code
+  assign msg_required = 'request.error_required' | t
+  assign msg_email = 'request.error_email' | t
+  assign msg_choice = 'request.error_choice' | t
+  assign msg_phone = 'request.error_phone' | t
+-%}
+{%- capture wa_url -%}{%- render 'whatsapp-url' -%}{%- endcapture -%}
+<section class="band band--split request" id="request" data-anchor aria-labelledby="request-heading">
+  <div>
+    <h2 class="kicker" id="request-heading">{{ 'request.heading' | t }}</h2>
+    <div class="prose"><p>{{ 'request.intro' | t }}</p></div>
+  </div>
+  <div>
+
+  <div class="request__primary">
+    <a class="button" href="{{ wa_url }}"{% if wa_url contains 'wa.me' %} target="_blank" rel="noopener" data-whatsapp{% endif %}>{{ 'request.whatsapp_cta' | t }}</a>
+    {%- if settings.contact_email != blank -%}
+      <p>{{ 'request.email_html' | t: email: settings.contact_email }}</p>
+    {%- endif -%}
+  </div>
+
+  <div class="request__alt" id="request-form">
+    <h3 class="kicker">{{ 'request.form_heading' | t }}</h3>
+    <p>{{ 'request.form_intro' | t }}</p>
+
+    <div class="request__form">
+      <form class="form" id="RequestForm" action="/api/request" method="post" novalidate data-request-form>
+        <div class="form__success" role="status" tabindex="-1" data-form-success hidden>
+          <p>{{ 'request.success_heading' | t }}</p>
+          <p>{{ 'request.success_body' | t }}</p>
+        </div>
+        <div data-form-fields>
+          <div class="form__summary" role="alert" tabindex="-1" data-form-summary data-msg-invalid="{{ 'request.error_summary' | t | escape }}" data-msg-server="{{ 'request.error_server' | t | escape }}" hidden></div>
+
+          <input type="hidden" name="lang" value="{{ lang }}">
+          <div class="form__hp" aria-hidden="true">
+            <label for="RequestForm-website">Website</label>
+            <input type="text" id="RequestForm-website" name="website" tabindex="-1" autocomplete="off" data-honeypot>
+          </div>
+
+          <div class="form__grid">
+            <div class="field field--wide">
+              <label for="RequestForm-word">{{ 'request.word' | t }}</label>
+              <input id="RequestForm-word" type="text" name="word" required maxlength="80" dir="auto"
+                data-msg-required="{{ msg_required }}" aria-describedby="RequestForm-word-error">
+              <p class="field__error" id="RequestForm-word-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="RequestForm-email">{{ 'request.email' | t }}</label>
+              <input id="RequestForm-email" type="email" name="email" autocomplete="email" required dir="ltr" maxlength="200"
+                data-msg-required="{{ msg_required }}" data-msg-email="{{ msg_email }}" aria-describedby="RequestForm-email-error">
+              <p class="field__error" id="RequestForm-email-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="RequestForm-phone">{{ 'request.phone' | t }} <span class="muted">({{ 'general.optional' | t }})</span></label>
+              <input id="RequestForm-phone" type="tel" name="phone" autocomplete="tel" dir="ltr" maxlength="40"
+                data-msg-phone="{{ msg_phone }}" aria-describedby="RequestForm-phone-error">
+              <p class="field__error" id="RequestForm-phone-error" hidden></p>
+            </div>
+
+            <fieldset class="field field--choice" data-required-group data-msg-required="{{ msg_choice }}" aria-describedby="RequestForm-via-error">
+              <legend>{{ 'request.contact_via' | t }}</legend>
+              <div class="choice">
+                <label><input type="radio" name="via" value="Email" required><span>{{ 'request.via_email' | t }}</span></label>
+                <label><input type="radio" name="via" value="WhatsApp" data-needs-phone><span>{{ 'request.via_whatsapp' | t }}</span></label>
+                <label><input type="radio" name="via" value="Phone" data-needs-phone><span>{{ 'request.via_phone' | t }}</span></label>
+              </div>
+              <p class="field__error" id="RequestForm-via-error" hidden></p>
+            </fieldset>
+          </div>
+
+          {%- if site.turnstile_site_key != blank -%}
+            <div class="cf-turnstile form__captcha" data-sitekey="{{ site.turnstile_site_key }}" data-language="{{ lang }}" data-size="flexible"></div>
+          {%- endif -%}
+
+          <button class="button button--outline" type="submit" data-submit data-label-sending="{{ 'request.sending' | t }}">{{ 'request.submit' | t }}</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+    <div class="form__legal">
+      <p class="muted">{{ 'request.privacy_html' | t: url: privacy_url }}</p>
+      <p class="muted">{{ 'request.nonbinding' | t }}</p>
+    </div>
+  </div>
+</section>

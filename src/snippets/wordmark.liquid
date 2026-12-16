@@ -1,0 +1,8 @@
+{%- comment -%} Brand mark. Always LTR, never mirrored. {%- endcomment -%}
+<a class="wordmark" href="{{ routes.root_url }}" dir="ltr" lang="en" aria-label="Gia&amp;Nor">
+  {%- if settings.logo != blank -%}
+    {{ settings.logo | image_url: width: 600 | image_tag: alt: 'Gia&Nor', width: settings.logo_width, class: 'wordmark__img', loading: 'eager', style: 'height:auto' }}
+  {%- else -%}
+    <span class="wordmark__text">Gia&amp;Nor</span>
+  {%- endif -%}
+</a>

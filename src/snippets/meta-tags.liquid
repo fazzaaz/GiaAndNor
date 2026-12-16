@@ -1,0 +1,33 @@
+{%- liquid
+  if template.name == 'index'
+    assign meta_title = 'meta.title' | t
+    assign meta_description = 'meta.description' | t
+  else
+    assign meta_title = page_title | append: ' — ' | append: shop.name
+    assign default_description = 'meta.description' | t
+    assign meta_description = page_description | default: default_description
+  endif
+  assign noindex_templates = '404'
+  assign template_name = template.name | append: ''
+-%}
+<title>{{ meta_title | escape }}</title>
+<meta name="description" content="{{ meta_description | escape }}">
+<link rel="canonical" href="{{ canonical_url }}">
+{%- for alt in alternates -%}
+  <link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.url }}">
+{%- endfor -%}
+{%- if noindex_templates contains template_name or site.noindex -%}
+  <meta name="robots" content="noindex, follow">
+{%- endif -%}
+<meta property="og:site_name" content="{{ shop.name | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ meta_title | escape }}">
+<meta property="og:description" content="{{ meta_description | escape }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:locale" content="{{ 'meta.og_locale' | t }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ meta_title | escape }}">
+<meta name="twitter:description" content="{{ meta_description | escape }}">

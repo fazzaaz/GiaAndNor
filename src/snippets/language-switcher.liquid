@@ -1,0 +1,38 @@
+{%- comment -%}
+  Svenska | العربية | English. Keeps the visitor on the same page; theme.js adds
+  the section currently in view as #anchor so the visitor stays in the same place.
+{%- endcomment -%}
+{%- liquid
+  assign current_root = request.locale.root_url
+  assign path = request.path
+  if current_root != '/'
+    assign path = path | remove_first: current_root
+  endif
+  if path == ''
+    assign path = '/'
+  endif
+  assign order = 'sv,ar,en' | split: ','
+-%}
+<ul class="lang" aria-label="{{ 'general.language' | t }}">
+  {%- for code in order -%}
+    {%- for language in localization.available_languages -%}
+      {%- if language.iso_code == code -%}
+        {%- liquid
+          assign href = language.root_url | append: path | replace: '//', '/'
+          case code
+            when 'sv'
+              assign label = 'Svenska'
+            when 'ar'
+              assign label = 'العربية'
+            else
+              assign label = 'English'
+          endcase
+        -%}
+        <li>
+          <a href="{{ href }}" hreflang="{{ code }}" lang="{{ code }}" data-lang-link
+            {%- if code == request.locale.iso_code %} aria-current="true"{% endif %}>{{ label }}</a>
+        </li>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+</ul>

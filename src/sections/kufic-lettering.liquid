@@ -1,0 +1,13 @@
+{%- assign label = 'lettering.image_label' | t -%}
+<section class="pair" id="lettering" data-anchor aria-labelledby="lettering-heading">
+  <div class="pair__item">
+    {%- render 'media', image: section.settings.image, label: label, sizes: '(min-width: 750px) 50vw, 100vw', ratio: 'auto', tone: 'light' -%}
+  </div>
+  <div class="pair__item pair__text">
+    <h2 class="kicker" id="lettering-heading">{{ 'lettering.heading' | t }}</h2>
+    <div class="prose">
+      <p>{{ 'lettering.body' | t }}</p>
+      <p>{{ 'lettering.note' | t }}</p>
+    </div>
+  </div>
+</section>
