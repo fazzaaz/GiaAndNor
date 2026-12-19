@@ -3,8 +3,8 @@
 //
 // Environment variables (Cloudflare Pages > Settings > Variables and Secrets; mark the keys as secrets):
 //   RESEND_API_KEY      secret, from resend.com
-//   REQUEST_TO_EMAIL    where requests are delivered, e.g. hello@gianor.se
-//   REQUEST_FROM_EMAIL  verified sender in Resend, e.g. "Gia&Nor <forfragan@gianor.se>"
+//   REQUEST_TO_EMAIL    where requests are delivered, e.g. hello@giaandnor.se
+//   REQUEST_FROM_EMAIL  verified sender in Resend, e.g. "Gia&Nor <forfragan@giaandnor.se>"
 //   TURNSTILE_SECRET    secret, from Cloudflare Turnstile (required whenever TURNSTILE_SITE_KEY is set at build)
 
 const LANGS = ['en', 'sv', 'ar'];

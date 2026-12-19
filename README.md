@@ -29,15 +29,15 @@ npm test                              # testar formulärfunktionen
 
 | Variabel | Typ | Exempel | Används till |
 | --- | --- | --- | --- |
-| `SITE_URL` | Text | `https://gianor.se` | Canonical, hreflang, sitemap. Utan den byggs sidan med noindex. |
+| `SITE_URL` | Text | `https://giaandnor.se` | Canonical, hreflang, sitemap. Utan den byggs sidan med noindex. |
 | `WHATSAPP_NUMBER` | Text | `46701234567` | WhatsApp-knapparna. Utan den går knapparna till formuläret. |
-| `CONTACT_EMAIL` | Text | `hello@gianor.se` | Visas på sidan och i integritetspolicyn |
+| `CONTACT_EMAIL` | Text | `hello@giaandnor.se` | Visas på sidan och i integritetspolicyn |
 | `INSTAGRAM_URL` | Text | `https://instagram.com/gianor` | Valfri |
 | `TURNSTILE_SITE_KEY` | Text | från Cloudflare Turnstile | Skräppostskydd (synligt i sidan, inte hemlig) |
 | `TURNSTILE_SECRET` | **Secret** | från Cloudflare Turnstile | Måste finnas om site key finns |
 | `RESEND_API_KEY` | **Secret** | från resend.com | Skicka mejl |
-| `REQUEST_TO_EMAIL` | Text | `hello@gianor.se` | Vart förfrågningar skickas |
-| `REQUEST_FROM_EMAIL` | Text | `Gia&Nor <forfragan@gianor.se>` | Avsändare, måste vara verifierad i Resend |
+| `REQUEST_TO_EMAIL` | Text | `hello@giaandnor.se` | Vart förfrågningar skickas |
+| `REQUEST_FROM_EMAIL` | Text | `Gia&Nor <forfragan@giaandnor.se>` | Avsändare, måste vara verifierad i Resend |
 
 Efter att du ändrat en variabel: Deployments > senaste > Retry deployment (texterna byggs in vid bygget).
 Inga nycklar ligger i koden.
