@@ -1,7 +1,13 @@
-<section class="band band--split" id="materials" data-anchor aria-labelledby="materials-heading">
-  <h2 class="kicker" id="materials-heading">{{ 'materials.heading' | t }}</h2>
-  <div class="prose">
-    <p>{{ 'materials.body' | t }}</p>
-    <p>{{ 'materials.options' | t }} {{ 'materials.certificate' | t }}</p>
+{%- assign label = 'materials.image_label' | t -%}
+<section class="pair material-gallery" id="materials" data-anchor aria-labelledby="materials-heading">
+  <div class="pair__item pair__text">
+    <h2 class="kicker" id="materials-heading">{{ 'materials.heading' | t }}</h2>
+    <div class="prose">
+      <p>{{ 'materials.body' | t }}</p>
+      <p>{{ 'materials.options' | t }} {{ 'materials.certificate' | t }}</p>
+    </div>
+  </div>
+  <div class="pair__item">
+    {%- render 'media', image: section.settings.image, label: label, sizes: '(min-width: 750px) 45vw, 100vw', ratio: 'auto', tone: 'light' -%}
   </div>
 </section>
