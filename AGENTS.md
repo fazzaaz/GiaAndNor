@@ -3,7 +3,7 @@
 These instructions apply to ChatGPT/Codex, Claude Code and other coding agents working in this repository.
 
 ## Single source of truth
-- Repository: fazzaaz/GiaAndNor. The default branch is main. Website: https://giaandnor.se.
+- Repository: fazzaaz/GiaAndNor. The default branch is main. Website: https://www.giaandnor.se.
 - Before any task, read README.md and inspect the latest main, open PRs and relevant files. If using a local clone, fetch origin and start from current origin/main; preserve any uncommitted user work.
 - Use a separate, descriptive branch per task (chatgpt/<task> or claude/<task>). Never force-push, overwrite another agent's changes, or commit directly to main for website changes.
 - Make focused commits and open a pull request describing what changed, test results, limitations, and any preview link. If another agent is working on the same files, coordinate through the PR before editing or merging.
