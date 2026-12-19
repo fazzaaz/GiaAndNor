@@ -1,20 +1,13 @@
-{%- liquid
-  assign label = 'hero.image_label' | t
-  assign label_2 = 'materials.image_label' | t
--%}
+{%- assign label = 'hero.image_label' | t -%}
 {%- capture wa_url -%}{%- render 'whatsapp-url' -%}{%- endcapture -%}
 <section class="pair pair--hero" id="top" data-anchor aria-labelledby="hero-heading">
-  <div class="pair__item">
-    {%- render 'media', image: section.settings.image, label: label, sizes: '(min-width: 750px) 50vw, 100vw', ratio: 'auto', eager: true, tone: 'dark' -%}
-    <div class="cap cap--bottom">
-      <h1 id="hero-heading">{{ 'hero.heading' | t }}</h1>
-      <p>{{ 'hero.subheading' | t }}</p>
-    </div>
+  <div class="hero-copy">
+    <p class="hero-copy__eyebrow" lang="en" dir="ltr">Gia&amp;Nor · Stockholm</p>
+    <h1 id="hero-heading">{{ 'hero.heading' | t }}</h1>
+    <p class="hero-copy__intro">{{ 'hero.subheading' | t }}</p>
+    <a class="button hero-copy__cta" href="{{ wa_url }}"{% if wa_url contains 'wa.me' %} target="_blank" rel="noopener" data-whatsapp{% endif %}>{{ 'hero.cta_short' | t }}</a>
   </div>
-  <div class="pair__item">
-    {%- render 'media', image: section.settings.image_2, label: label_2, sizes: '(min-width: 750px) 50vw, 100vw', ratio: 'auto', eager: true, tone: 'dark' -%}
-    <div class="cap cap--bottom">
-      <a href="{{ wa_url }}"{% if wa_url contains 'wa.me' %} target="_blank" rel="noopener" data-whatsapp{% endif %}>{{ 'hero.cta' | t }}</a>
-    </div>
+  <div class="pair__item hero-image">
+    {%- render 'media', image: section.settings.image, label: label, sizes: '(min-width: 750px) 55vw, 100vw', ratio: 'auto', eager: true, tone: 'light' -%}
   </div>
 </section>
