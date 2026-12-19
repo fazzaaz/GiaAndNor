@@ -14,7 +14,7 @@ const ENV = { RESEND_API_KEY: 'k', REQUEST_TO_EMAIL: 'owner@example.com', REQUES
 const good = { word: 'Nora', email: 'a@b.se', phone: '', via: 'Email', lang: 'sv', website: '' };
 const post = (body, env = ENV, headers = {}) => onRequestPost({
   env,
-  request: new Request('https://gianor.se/api/request', { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://gianor.se', ...headers }, body: typeof body === 'string' ? body : JSON.stringify(body) }),
+  request: new Request('https://giaandnor.se/api/request', { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://giaandnor.se', ...headers }, body: typeof body === 'string' ? body : JSON.stringify(body) }),
 });
 
 const tests = {

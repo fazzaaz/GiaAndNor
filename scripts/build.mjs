@@ -1,7 +1,7 @@
 // Builds the static Gia&Nor site into dist/ from the Liquid templates and the language files.
 //
 // Settings come from environment variables (set them in Cloudflare Pages > Settings > Variables):
-//   SITE_URL            e.g. https://gianor.se   (without it the site is built with noindex)
+//   SITE_URL            e.g. https://giaandnor.se   (without it the site is built with noindex)
 //   WHATSAPP_NUMBER     e.g. 46701234567          (without it the WhatsApp buttons go to the form)
 //   CONTACT_EMAIL       shown on the site
 //   INSTAGRAM_URL       optional
