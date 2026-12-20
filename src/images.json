@@ -88,5 +88,13 @@
     "widths": [
       1400
     ]
+  },
+  "workshop": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      1448
+    ],
+    "format": "webp"
   }
 }
