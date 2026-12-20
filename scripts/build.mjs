@@ -61,7 +61,7 @@ function makeEngine(lang, globals) {
   engine.registerFilter('image_url', i => i);
   engine.registerFilter('image_tag', (img, ...args) => {
     const o = Object.fromEntries(args.filter(Array.isArray));
-    const src = w => `/assets/img/${img.name}-${w}.${img.format || 'jpg'}`;
+    const src = w => `/assets/img/${img.name}-${w}.jpg`;
     const largest = img.widths[img.widths.length - 1];
     const srcset = img.widths.map(w => `${src(w)} ${w}w`).join(', ');
     return `<img src="${src(largest)}" srcset="${srcset}" sizes="${esc(o.sizes || '100vw')}" width="${img.width}" height="${img.height}" alt="${esc(o.alt)}" class="${esc(o.class)}" loading="${esc(o.loading || 'lazy')}" decoding="async"${o.fetchpriority && o.fetchpriority !== 'auto' ? ` fetchpriority="${o.fetchpriority}"` : ''}>`;

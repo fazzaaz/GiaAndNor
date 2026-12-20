@@ -15,49 +15,49 @@
     "logo_alt": "Gia&Nor"
   },
   "nav": {
-    "pieces": "Smycken",
+    "pieces": "Utvalda verk",
     "lettering": "Kufisk skrift",
-    "process": "Så går det till",
+    "process": "Processen",
     "materials": "Material",
     "information": "Information",
-    "request": "Förfrågan"
+    "request": "Skicka en förfrågan"
   },
   "hero": {
-    "heading": "Ditt namn i guld",
-    "subheading": "Personliga namnhalsband i massivt 18 karat guld. Tillverkas på beställning i Stockholm.",
+    "heading": "Ett halsband byggt av ditt namn.",
+    "subheading": "Skräddarsytt i 18 karat guld, tillverkat på beställning i Stockholm.",
     "cta": "Skicka en förfrågan via WhatsApp",
-    "image_label": "Tre geometriska namnhalsband i guld",
+    "image_label": "Huvudbild: ett halsband",
     "cta_short": "Skicka en förfrågan"
   },
   "pieces": {
-    "heading": "Utvalda smycken",
-    "intro": "Exempel på olika utföranden.",
-    "piece_1": "Design 01",
-    "piece_2": "Design 02",
-    "piece_3": "Design 03",
+    "heading": "Utvalda verk",
+    "intro": "Tre namn, tre hängen. Varje form ritas en gång, för en person.",
+    "piece_1": "Verk 01",
+    "piece_2": "Verk 02",
+    "piece_3": "Verk 03",
     "caption": "Massivt 18 karat guld"
   },
   "lettering": {
     "heading": "Kufisk skrift",
-    "body": "Vi formger namn och ord i geometrisk kufisk skrift, där arabiska bokstäver formas med raka linjer och räta vinklar.",
-    "note": "Du får se och godkänna designen innan halsbandet tillverkas.",
-    "image_label": "Två personer arbetar med ett guldsmycke vid en arbetsbänk"
+    "body": "Kvadratisk kufisk skrift är en av de äldsta formerna av arabisk skrift: bokstäver byggda av raka linjer och räta vinklar, satta på ett rutnät. Vi ritar ditt namn i den geometrin, bokstav för bokstav, tills det håller ihop som en enda form – ett hänge som går att läsa.",
+    "note": "Innan något tillverkas visar skissen exakt hur dina bokstäver blir hänget.",
+    "image_label": "Skiss: från bokstäver till hänge"
   },
   "process": {
-    "heading": "Så går det till",
-    "step_1_title": "Namn eller ord",
-    "step_1_body": "Skicka namnet eller ordet du vill ha på halsbandet.",
+    "heading": "Processen",
+    "step_1_title": "Skicka ditt namn",
+    "step_1_body": "Skriv till oss på WhatsApp, eller lämna dina uppgifter, med namnet eller ordet du vill ha.",
     "step_2_title": "Skiss och offert",
-    "step_2_body": "Du får en skiss och en offert. Två designändringar ingår.",
+    "step_2_body": "Du får en personlig skiss och en individuell offert. Två designändringar ingår.",
     "step_3_title": "Godkännande",
-    "step_3_body": "När du godkänt skissen och offerten får du en betalningslänk.",
-    "step_4_title": "Tillverkning",
-    "step_4_body": "Tillverkningen tar cirka tio dagar efter godkännande och betalning."
+    "step_3_body": "När du har godkänt design och offert bekräftar vi beställningen och skickar en säker betalningslänk.",
+    "step_4_title": "Tillverkas i Stockholm",
+    "step_4_body": "Halsbandet tillverkas på beställning i Stockholm på cirka tio dagar efter godkännande och betalning, och skickas med sitt certifikat."
   },
   "materials": {
-    "heading": "Material",
-    "body": "Halsbanden tillverkas i massivt 18 karat guld.",
-    "options": "Diamanter och emalj finns som tillval.",
+    "heading": "Material och hantverk",
+    "body": "Massivt 18 karat guld, aldrig förgyllt. Varje hänge tillverkas från din godkända skiss och färdigställs i Stockholm.",
+    "options": "Diamanter och emalj kan läggas till som tillval.",
     "certificate": "Varje halsband levereras med certifikat.",
     "image_label": "Detalj: guld och finish"
   },
@@ -85,7 +85,7 @@
   },
   "request": {
     "heading": "Skicka en förfrågan",
-    "intro": "Berätta vilket namn eller ord du vill ha. Vi återkommer med en skiss och offert.",
+    "intro": "Skicka namnet eller ordet till oss på WhatsApp. Vi svarar med en skiss och en offert och tar det vidare tillsammans med dig.",
     "email": "E-post",
     "phone": "Telefon / WhatsApp",
     "word": "Namn eller ord till hänget",
@@ -103,8 +103,8 @@
     "preview_notice": "Endast förhandsvisning: i den riktiga butiken skickas förfrågan till Gia&Nor.",
     "whatsapp_cta": "Skriv till oss på WhatsApp",
     "email_html": "Eller mejla <a href=\"mailto:{{ email }}\" dir=\"ltr\"><bdi>{{ email }}</bdi></a>.",
-    "form_heading": "Förfrågan via formulär",
-    "form_intro": "Fyll i dina uppgifter så kontaktar vi dig.",
+    "form_heading": "Vill du hellre inte chatta?",
+    "form_intro": "Lämna namnet och dina uppgifter, så kontaktar vi dig på det sätt du föredrar.",
     "contact_via": "Kontakta mig via",
     "via_email": "E-post",
     "via_whatsapp": "WhatsApp",
@@ -134,7 +134,7 @@
     "submit": "Gå in"
   },
   "aside": {
-    "tagline": "Personliga namnhalsband i 18 karat guld.",
+    "tagline": "Namnhalsband i massivt 18 karat guld, ritade i kufisk skrift. Tillverkade på beställning i Stockholm.",
     "copyright": "© {{ year }} Gia&Nor"
   },
   "whatsapp": {
