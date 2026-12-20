@@ -11,7 +11,7 @@
         assign title = title_key | t
       -%}
       <li class="card">
-        {%- render 'media', image: section.settings[key], label: title, sizes: '(min-width: 750px) 33vw, 80vw', ratio: '1 / 1', tone: 'light' -%}
+        {%- render 'media', image: section.settings[key], label: title, sizes: '(min-width: 750px) 33vw, 80vw', ratio: '4 / 5', tone: 'dark' -%}
         <h3 class="card__title">{{ title }}</h3>
         <p class="card__sub">{{ 'pieces.caption' | t }}</p>
       </li>

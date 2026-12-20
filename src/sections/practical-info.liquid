@@ -1,4 +1,4 @@
-{%- assign rows = 'production,leadtime,shipping,price,changes,ordering' | split: ',' -%}
+{%- assign rows = 'material,production,leadtime,options,certificate,shipping,price,changes,ordering' | split: ',' -%}
 <section class="band band--split" id="information" data-anchor aria-labelledby="info-heading">
   <h2 class="kicker" id="info-heading">{{ 'info.heading' | t }}</h2>
   <div>
@@ -14,5 +14,6 @@
         </div>
       {%- endfor -%}
     </dl>
+    <p class="muted specs__note">{{ 'info.nonbinding' | t }}</p>
   </div>
 </section>
