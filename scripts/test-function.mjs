@@ -36,7 +36,7 @@ const tests = {
   'turnstile success sends': async () => { assert.equal((await post({ ...good, 'cf-turnstile-response': 't' }, { ...ENV, TURNSTILE_SECRET: 's' })).status, 200); },
   'Resend failure gives 502': async () => { resendStatus = 500; assert.equal((await post(good)).status, 502); },
   'newlines cannot reach the subject': async () => { const r = await post({ ...good, word: 'A\r\nBcc: x@y.z' }); assert.equal(r.status, 200); assert.ok(!/[\r\n]/.test(sent[0].subject)); },
-  'unknown language falls back to en': async () => { await post({ ...good, lang: 'xx' }); assert.match(sent[0].text, /Page language: en/); },
+  'unknown language falls back to sv': async () => { await post({ ...good, lang: 'xx' }); assert.match(sent[0].text, /Page language: sv/); },
 };
 let fail = 0;
 for (const [name, fn] of Object.entries(tests)) {

@@ -1,2 +1,3 @@
-/  /en/  302
-/policies/privacy-policy  /en/privacy/  301
+# Swedish is the default language. {{DEFAULT_LANG}} is filled in by scripts/build.mjs.
+/  /{{DEFAULT_LANG}}/  302
+/policies/privacy-policy  /{{DEFAULT_LANG}}/privacy/  301

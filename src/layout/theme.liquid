@@ -10,12 +10,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#faf8f3">
     {%- render 'meta-tags' -%}
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     {%- if lang == 'ar' -%}
-      {{ 'plex-arabic-400.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
+      {{ 'fonts/plex-arabic-400.woff2' | asset_url | preload_tag }}
+    {%- else -%}
+      {{ 'fonts/schibsted-grotesk-latin-400-normal.woff2' | asset_url | preload_tag }}
     {%- endif -%}
+    {{ 'fonts/newsreader-latin-400-normal.woff2' | asset_url | preload_tag }}
     {%- render 'font-styles' -%}
     {{ 'base.css' | asset_url | stylesheet_tag }}
     <script>document.documentElement.classList.replace('no-js','js');</script>

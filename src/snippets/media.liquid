@@ -1,34 +1,16 @@
 {%- comment -%}
-  Renders an image, or a clearly marked placeholder when no image is set.
-  Params: image, label (placeholder text), sizes, ratio (e.g. '4 / 5'), eager (bool), tone ('light'|'dark')
+  Renders a responsive image. Params: image, alt, sizes, ratio (e.g. '4 / 5'), eager (bool)
 {%- endcomment -%}
 {%- liquid
   assign ratio = ratio | default: '4 / 5'
-  assign tone = tone | default: 'light'
+  if eager
+    assign loading = 'eager'
+    assign priority = 'high'
+  else
+    assign loading = 'lazy'
+    assign priority = 'auto'
+  endif
 -%}
 <div class="media" style="--ratio: {{ ratio }};">
-  {%- if image != blank -%}
-    {%- liquid
-      assign alt = image.alt | default: label
-      if eager
-        assign loading = 'eager'
-        assign priority = 'high'
-      else
-        assign loading = 'lazy'
-        assign priority = 'auto'
-      endif
-    -%}
-    {{ image | image_url: width: 2400 | image_tag:
-      widths: '480, 750, 1000, 1400, 1800, 2400',
-      sizes: sizes,
-      loading: loading,
-      fetchpriority: priority,
-      alt: alt,
-      class: 'media__img'
-    }}
-  {%- else -%}
-    <div class="media__placeholder media__placeholder--{{ tone }}" role="img" aria-label="{{ 'general.image_placeholder' | t }}: {{ label }}">
-      <span class="media__placeholder-label">{{ 'general.image_placeholder' | t }}<br>{{ label }}</span>
-    </div>
-  {%- endif -%}
+  {{ image | image_url | image_tag: sizes: sizes, loading: loading, fetchpriority: priority, alt: alt, class: 'media__img' }}
 </div>

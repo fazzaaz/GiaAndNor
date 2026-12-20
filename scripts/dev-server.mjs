@@ -9,7 +9,7 @@ import { onRequestPost } from '../functions/api/request.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const PORT = Number(process.env.PORT || 8788);
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain' };
 
 if (process.env.MOCK_EMAIL) {
   const realFetch = globalThis.fetch;
@@ -37,7 +37,7 @@ http.createServer(async (req, res) => {
     res.writeHead(out.status, Object.fromEntries(out.headers));
     return res.end(await out.text());
   }
-  if (url.pathname === '/') { res.writeHead(302, { Location: '/en/' }); return res.end(); }
+  if (url.pathname === '/') { res.writeHead(302, { Location: '/sv/' }); return res.end(); }
   let file = path.join(DIST, decodeURIComponent(url.pathname));
   if (!file.startsWith(DIST)) { res.writeHead(400); return res.end(); }
   if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
@@ -47,4 +47,4 @@ http.createServer(async (req, res) => {
   if (!fs.existsSync(file)) { res.writeHead(404, { 'Content-Type': TYPES['.html'] }); return res.end(fs.readFileSync(path.join(DIST, '404.html'))); }
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
-}).listen(PORT, () => console.log(`http://localhost:${PORT}/en/`));
+}).listen(PORT, () => console.log(`http://localhost:${PORT}/sv/`));

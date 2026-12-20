@@ -1,22 +1,10 @@
-/* Gia&Nor theme script: image fade-in, language switch that keeps position, request form. */
+/* Gia&Nor theme script: header, menu, language switch that keeps position, request form. */
 (function () {
   'use strict';
-  /* Images fade in once loaded (restrained, like the reference). */
-  document.querySelectorAll('.media__img').forEach(function (img) {
-    if (img.complete) img.classList.add('is-loaded');
-    else img.addEventListener('load', function () { img.classList.add('is-loaded'); }, { once: true });
-  });
-
-  /* Header: transparent over the opening images, solid white after. */
+  /* Header: a hairline appears once the page is scrolled. */
   var header = document.querySelector('[data-header]');
-  var hero = document.querySelector('.pair--hero');
-  function updateHeader() {
-    if (!header) return;
-    var limit = hero ? hero.offsetHeight - header.offsetHeight : -1;
-    header.classList.toggle('is-solid', window.scrollY >= limit);
-  }
+  function updateHeader() { if (header) header.classList.toggle('is-scrolled', window.scrollY > 4); }
   window.addEventListener('scroll', updateHeader, { passive: true });
-  window.addEventListener('resize', updateHeader);
   updateHeader();
 
   /* Menu overlay */

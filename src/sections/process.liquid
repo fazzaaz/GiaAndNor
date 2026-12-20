@@ -1,5 +1,5 @@
-<section class="band" id="process" data-anchor aria-labelledby="process-heading">
-  <h2 class="kicker" id="process-heading">{{ 'process.heading' | t }}</h2>
+<section class="section" id="process" data-anchor aria-labelledby="process-heading">
+  <h2 class="heading" id="process-heading">{{ 'process.heading' | t }}</h2>
   <ol class="steps">
     {%- for i in (1..4) -%}
       {%- liquid
@@ -7,7 +7,7 @@
         assign b_key = 'process.step_' | append: i | append: '_body'
       -%}
       <li class="step">
-        <span class="step__num" aria-hidden="true">0{{ i }}</span>
+        <span class="step__num label" aria-hidden="true">0{{ i }}</span>
         <h3 class="step__title">{{ t_key | t }}</h3>
         <p>{{ b_key | t }}</p>
       </li>

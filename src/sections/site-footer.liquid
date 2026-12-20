@@ -1,27 +1,21 @@
 {%- liquid
-  assign home = routes.root_url
-  if template.name == 'index'
-    assign home = ''
-  endif
   assign privacy_url = routes.root_url | append: 'privacy/'
   assign year = 'now' | date: '%Y'
 -%}
 {%- capture wa_url -%}{%- render 'whatsapp-url' -%}{%- endcapture -%}
 <footer class="site-footer">
   <div class="site-footer__cols">
-    <div>
-      <h2 class="site-footer__h">{{ 'footer.explore' | t }}</h2>
-      <ul>
-        <li><a href="{{ home }}#pieces">{{ 'nav.pieces' | t }}</a></li>
-        <li><a href="{{ home }}#lettering">{{ 'nav.lettering' | t }}</a></li>
-        <li><a href="{{ home }}#process">{{ 'nav.process' | t }}</a></li>
-        <li><a href="{{ home }}#information">{{ 'nav.information' | t }}</a></li>
-      </ul>
+    <div class="site-footer__brand">
+      {%- render 'wordmark' -%}
+      <p>{{ 'footer.tagline' | t }}</p>
     </div>
+    {%- if wa_url contains 'wa.me' or settings.contact_email != blank or settings.instagram_url != blank -%}
     <div>
-      <h2 class="site-footer__h">{{ 'footer.contact_heading' | t }}</h2>
+      <h2 class="label">{{ 'footer.contact_heading' | t }}</h2>
       <ul>
-        <li><a href="{{ wa_url }}"{% if wa_url contains 'wa.me' %} target="_blank" rel="noopener"{% endif %}>WhatsApp</a></li>
+        {%- if wa_url contains 'wa.me' -%}
+          <li><a href="{{ wa_url }}" target="_blank" rel="noopener">WhatsApp</a></li>
+        {%- endif -%}
         {%- if settings.contact_email != blank -%}
           <li><a href="mailto:{{ settings.contact_email }}" dir="ltr"><bdi>{{ settings.contact_email }}</bdi></a></li>
         {%- endif -%}
@@ -30,16 +24,14 @@
         {%- endif -%}
       </ul>
     </div>
+    {%- endif -%}
     <div>
-      <h2 class="site-footer__h">{{ 'footer.language' | t }}</h2>
+      <h2 class="label">{{ 'footer.language' | t }}</h2>
       {%- render 'language-switcher' -%}
-    </div>
-    <div>
-      <h2 class="site-footer__h">Gia&amp;Nor</h2>
-      <p>{{ 'aside.tagline' | t }}</p>
     </div>
   </div>
   <div class="site-footer__bottom">
-    <p>{{ 'aside.copyright' | t: year: year }} | <a href="{{ privacy_url }}">{{ 'footer.privacy' | t }}</a></p>
+    <p><span dir="ltr">{{ 'footer.copyright' | t: year: year }}</span></p>
+    <p><a href="{{ privacy_url }}">{{ 'footer.privacy' | t }}</a></p>
   </div>
 </footer>

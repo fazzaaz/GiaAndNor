@@ -4,7 +4,6 @@
     assign home = ''
   endif
 -%}
-{%- capture wa_url -%}{%- render 'whatsapp-url' -%}{%- endcapture -%}
 <header class="site-header" data-header>
   <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="SiteMenu" data-menu-toggle>
     <span class="burger" aria-hidden="true"><span></span><span></span></span>
@@ -12,7 +11,7 @@
     <span class="visually-hidden" data-label-close hidden>{{ 'general.close' | t }}</span>
   </button>
   <div class="site-header__logo">{%- render 'wordmark' -%}</div>
-  <a class="site-header__cta" href="{{ wa_url }}"{% if wa_url contains 'wa.me' %} target="_blank" rel="noopener" data-whatsapp{% endif %}>{{ 'hero.cta_short' | t }}</a>
+  <a class="site-header__cta" href="{{ home }}#request">{{ 'hero.cta_short' | t }}</a>
 </header>
 
 <div class="site-menu" id="SiteMenu" data-menu>
@@ -21,15 +20,12 @@
       <li><a href="{{ home }}#pieces">{{ 'nav.pieces' | t }}</a></li>
       <li><a href="{{ home }}#lettering">{{ 'nav.lettering' | t }}</a></li>
       <li><a href="{{ home }}#process">{{ 'nav.process' | t }}</a></li>
-      <li><a href="{{ home }}#materials">{{ 'nav.materials' | t }}</a></li>
       <li><a href="{{ home }}#information">{{ 'nav.information' | t }}</a></li>
-    </ul>
-    <ul class="site-menu__list">
       <li><a href="{{ home }}#request">{{ 'nav.request' | t }}</a></li>
     </ul>
   </nav>
   <div class="site-menu__lang">
-    <p class="muted">{{ 'footer.language' | t }}</p>
+    <p class="label">{{ 'footer.language' | t }}</p>
     {%- render 'language-switcher' -%}
   </div>
 </div>

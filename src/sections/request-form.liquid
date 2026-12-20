@@ -7,23 +7,28 @@
   assign msg_phone = 'request.error_phone' | t
 -%}
 {%- capture wa_url -%}{%- render 'whatsapp-url' -%}{%- endcapture -%}
-<section class="band band--split request" id="request" data-anchor aria-labelledby="request-heading">
-  <div>
-    <h2 class="kicker" id="request-heading">{{ 'request.heading' | t }}</h2>
+{%- assign has_whatsapp = false -%}
+{%- if wa_url contains 'wa.me' -%}{%- assign has_whatsapp = true -%}{%- endif -%}
+<section class="section split request" id="request" data-anchor aria-labelledby="request-heading">
+  <div class="request__intro">
+    <h2 class="heading" id="request-heading">{{ 'request.heading' | t }}</h2>
     <div class="prose"><p>{{ 'request.intro' | t }}</p></div>
   </div>
   <div>
-
+  {%- comment -%} The WhatsApp button only exists when a number is configured; it never points to the form. {%- endcomment -%}
+  {%- if has_whatsapp or settings.contact_email != blank -%}
   <div class="request__primary">
-    <a class="button" href="{{ wa_url }}"{% if wa_url contains 'wa.me' %} target="_blank" rel="noopener" data-whatsapp{% endif %}>{{ 'request.whatsapp_cta' | t }}</a>
+    {%- if has_whatsapp -%}
+      <a class="button" href="{{ wa_url }}" target="_blank" rel="noopener" data-whatsapp>{{ 'request.whatsapp_cta' | t }}</a>
+    {%- endif -%}
     {%- if settings.contact_email != blank -%}
       <p>{{ 'request.email_html' | t: email: settings.contact_email }}</p>
     {%- endif -%}
   </div>
+  {%- endif -%}
 
   <div class="request__alt" id="request-form">
-    <h3 class="kicker">{{ 'request.form_heading' | t }}</h3>
-    <p>{{ 'request.form_intro' | t }}</p>
+    {%- if has_whatsapp -%}<h3 class="label">{{ 'request.form_heading' | t }}</h3>{%- endif -%}
 
     <div class="request__form">
       <form class="form" id="RequestForm" action="/api/request" method="post" novalidate data-request-form>
@@ -77,15 +82,15 @@
             <div class="cf-turnstile form__captcha" data-sitekey="{{ site.turnstile_site_key }}" data-language="{{ lang }}" data-size="flexible"></div>
           {%- endif -%}
 
-          <button class="button button--outline" type="submit" data-submit data-label-sending="{{ 'request.sending' | t }}">{{ 'request.submit' | t }}</button>
+          <button class="button" type="submit" data-submit data-label-sending="{{ 'request.sending' | t }}">{{ 'request.submit' | t }}</button>
         </div>
       </form>
     </div>
   </div>
 
     <div class="form__legal">
-      <p class="muted">{{ 'request.privacy_html' | t: url: privacy_url }}</p>
-      <p class="muted">{{ 'request.nonbinding' | t }}</p>
+      <p>{{ 'request.privacy_html' | t: url: privacy_url }}</p>
+      <p>{{ 'request.nonbinding' | t }}</p>
     </div>
   </div>
 </section>
