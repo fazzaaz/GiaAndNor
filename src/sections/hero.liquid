@@ -1,11 +1,11 @@
-{%- assign label = 'hero.image_label' | t -%}
-<section class="pair pair--hero" id="top" data-anchor aria-labelledby="hero-heading">
+<section class="hero" id="top" data-anchor aria-labelledby="hero-heading">
   <div class="hero__copy">
     <h1 id="hero-heading">{{ 'hero.heading' | t }}</h1>
     <p>{{ 'hero.subheading' | t }}</p>
-    <a class="hero__link" href="#request">{{ 'hero.cta_short' | t }}</a>
+    <a class="text-link" href="#request">{{ 'hero.cta_short' | t }}</a>
   </div>
   <div class="hero__photo">
-    {%- render 'media', image: section.settings.image, label: label, sizes: '(min-width: 750px) 55vw, 100vw', ratio: '1 / 1', eager: true -%}
+    {%- assign alt = 'hero.image_label' | t -%}
+    {%- render 'media', image: section.settings.image, alt: alt, sizes: '(min-width: 750px) 48vw, 100vw', ratio: '4 / 5', eager: true -%}
   </div>
 </section>

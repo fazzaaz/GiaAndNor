@@ -7,7 +7,7 @@
 //   REQUEST_FROM_EMAIL  verified sender in Resend, e.g. "Gia&Nor <forfragan@gianor.se>"
 //   TURNSTILE_SECRET    secret, from Cloudflare Turnstile (required whenever TURNSTILE_SITE_KEY is set at build)
 
-const LANGS = ['en', 'sv', 'ar'];
+const LANGS = ['sv', 'en', 'ar'];
 const VIA = ['Email', 'WhatsApp', 'Phone'];
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const MAX_BODY = 10_000;
@@ -61,7 +61,7 @@ export async function onRequestPost({ request, env }) {
   const email = clean(data.email, 200);
   const phone = clean(data.phone, 40);
   const via = clean(data.via, 20);
-  const lang = LANGS.includes(data.lang) ? data.lang : 'en';
+  const lang = LANGS.includes(data.lang) ? data.lang : 'sv';
 
   const errors = [];
   if (!word) errors.push('word');

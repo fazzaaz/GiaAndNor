@@ -1,6 +1,6 @@
 # Gia&Nor – webbplats
 
-Statisk showroom-webbplats på engelska (`/en`, standard), svenska (`/sv`) och arabiska (`/ar`, höger till vänster).
+Statisk showroom-webbplats på svenska (`/sv`, standard), engelska (`/en`) och arabiska (`/ar`, höger till vänster). `/` skickar besökaren till `/sv/`.
 Den byggs från mallarna i `src/` och språkfilerna i `src/locales/` och körs på Cloudflare Pages.
 Formuläret skickas till en Cloudflare-funktion (`functions/api/request.js`) som mejlar förfrågan via Resend.
 
@@ -11,7 +11,8 @@ Formuläret skickas till en Cloudflare-funktion (`functions/api/request.js`) som
 | `src/locales/*.json` | All text, en fil per språk |
 | `src/sections/`, `src/snippets/`, `src/layout/` | Sidans delar (Liquid) |
 | `src/home.json` | Startsidans ordning och vilka bilder som visas |
-| `src/assets/` | CSS, JS, typsnitt och bilder (`img/`) |
+| `src/assets/` | CSS, JS, typsnitt (`fonts/`, alla SIL OFL) och bilder (`img/`) |
+| `photos/originals/` | Ägarens originalfoton (publiceras inte). `scripts/grade-photos.py` gör webbplatsens bilder av dem. |
 | `src/static/` | `_redirects`, `_headers`, favicon (kopieras som de är) |
 | `functions/api/request.js` | Tar emot formuläret, skräppostskydd, skickar mejl |
 | `scripts/build.mjs` | Bygger `dist/` |
@@ -21,7 +22,7 @@ Formuläret skickas till en Cloudflare-funktion (`functions/api/request.js`) som
 ```
 npm install
 npm run build                         # bygger dist/
-MOCK_EMAIL=1 npm run dev              # http://localhost:8788/en/ (formuläret låtsas skicka)
+MOCK_EMAIL=1 npm run dev              # http://localhost:8788/sv/ (formuläret låtsas skicka)
 npm test                              # testar formulärfunktionen
 ```
 
@@ -29,8 +30,8 @@ npm test                              # testar formulärfunktionen
 
 | Variabel | Typ | Exempel | Används till |
 | --- | --- | --- | --- |
-| `SITE_URL` | Text | `https://gianor.se` | Canonical, hreflang, sitemap. Utan den byggs sidan med noindex. |
-| `WHATSAPP_NUMBER` | Text | `46701234567` | WhatsApp-knapparna. Utan den går knapparna till formuläret. |
+| `SITE_URL` | Text | `https://www.giaandnor.se` | Canonical, hreflang, sitemap. Produktionsbyggen (gren `main`) använder `https://www.giaandnor.se` om den saknas; övriga byggen utan den får noindex. |
+| `WHATSAPP_NUMBER` | Text | `46701234567` | WhatsApp-knapparna. Utan den visas inga WhatsApp-knappar, bara formuläret. |
 | `CONTACT_EMAIL` | Text | `hello@gianor.se` | Visas på sidan och i integritetspolicyn |
 | `INSTAGRAM_URL` | Text | `https://instagram.com/gianor` | Valfri |
 | `TURNSTILE_SITE_KEY` | Text | från Cloudflare Turnstile | Skräppostskydd (synligt i sidan, inte hemlig) |
@@ -47,3 +48,9 @@ Byggmall i Cloudflare Pages: Framework preset `None`, Build command `npm run bui
 ## Betalning
 
 Ingen betalning på sidan (v1). Betalningslänk skickas separat till varje kund efter godkänd skiss och ligger helt utanför den här koden.
+
+## Bilder
+
+Använd bara riktiga fotografier. AI-genererade bilder får inte visas som produktfoton eller som foton av verkliga personer.
+Sektionen `founders` (ett litet foto av Gia och Nor bredvid en kort text) finns i `src/sections/founders.liquid` men är inte med i `src/home.json`.
+Lägg till den först när det finns ett verifierat originalfoto och en text från ägaren (`founders.*` i språkfilerna).

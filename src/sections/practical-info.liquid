@@ -1,18 +1,16 @@
-{%- assign rows = 'production,leadtime,shipping,price,changes,ordering' | split: ',' -%}
-<section class="band band--split" id="information" data-anchor aria-labelledby="info-heading">
-  <h2 class="kicker" id="info-heading">{{ 'info.heading' | t }}</h2>
-  <div>
-    <dl class="specs">
-      {%- for row in rows -%}
-        {%- liquid
-          assign l_key = 'info.' | append: row | append: '_label'
-          assign v_key = 'info.' | append: row | append: '_value'
-        -%}
-        <div class="specs__row">
-          <dt>{{ l_key | t }}</dt>
-          <dd>{{ v_key | t }}</dd>
-        </div>
-      {%- endfor -%}
-    </dl>
-  </div>
+{%- assign rows = 'material,options,certificate,production,leadtime,shipping,price,changes' | split: ',' -%}
+<section class="section split" id="information" data-anchor aria-labelledby="info-heading">
+  <h2 class="heading" id="info-heading">{{ 'info.heading' | t }}</h2>
+  <dl class="specs">
+    {%- for row in rows -%}
+      {%- liquid
+        assign l_key = 'info.' | append: row | append: '_label'
+        assign v_key = 'info.' | append: row | append: '_value'
+      -%}
+      <div class="specs__row">
+        <dt>{{ l_key | t }}</dt>
+        <dd>{{ v_key | t }}</dd>
+      </div>
+    {%- endfor -%}
+  </dl>
 </section>

@@ -1,0 +1,19 @@
+{%- comment -%}
+  Gia&Nor: a small personal photograph beside a short text. Only add this section to home.json
+  with a verified original photograph of the real people (not an AI image) and text from the owner.
+  Settings: image (from images.json). Text: founders.heading / founders.body / founders.caption.
+{%- endcomment -%}
+{%- assign body = 'founders.body' | t -%}
+{%- assign caption = 'founders.caption' | t -%}
+<section class="section founders" id="founders" data-anchor aria-labelledby="founders-heading">
+  <figure class="snapshot">
+    <div class="snapshot__frame">
+      {%- render 'media', image: section.settings.image, alt: caption, sizes: '260px', ratio: '1 / 1' -%}
+    </div>
+    {%- if caption != blank -%}<figcaption class="snapshot__caption">{{ caption }}</figcaption>{%- endif -%}
+  </figure>
+  <div class="founders__text">
+    <h2 class="heading" id="founders-heading" dir="ltr">{{ 'founders.heading' | t }}</h2>
+    {%- if body != blank -%}<div class="prose"><p>{{ body }}</p></div>{%- endif -%}
+  </div>
+</section>

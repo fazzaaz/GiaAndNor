@@ -1,34 +1,11 @@
 {
-  "_comment": "Order of the homepage sections and the images each one shows. Image names refer to src/assets/img (see src/images.json).",
+  "_comment": "Order of the homepage sections and the images each one shows (names from src/images.json). The 'founders' section exists but is left out until a verified original photograph and text are supplied.",
   "sections": [
-    {
-      "type": "hero",
-      "images": {
-        "image": "original-trio"
-      }
-    },
-    {
-      "type": "selected-pieces",
-      "images": {
-        "image_1": "original-pink",
-        "image_2": "original-duo",
-        "image_3": "original-box"
-      }
-    },
-    {
-      "type": "kufic-lettering"
-    },
-    {
-      "type": "process"
-    },
-    {
-      "type": "materials"
-    },
-    {
-      "type": "practical-info"
-    },
-    {
-      "type": "request-form"
-    }
+    { "type": "hero", "images": { "image": "piece-trio" } },
+    { "type": "selected-pieces", "images": { "image_1": "piece-pink", "image_2": "piece-duo" } },
+    { "type": "kufic-lettering" },
+    { "type": "process" },
+    { "type": "practical-info" },
+    { "type": "request-form" }
   ]
 }
