@@ -1,64 +1,72 @@
 {
- "hero": {
-  "width": 1800,
-  "height": 2400,
-  "widths": [
-   800,
-   1400,
-   1800
-  ]
- },
- "kufisk-skiss": {
-  "width": 1000,
-  "height": 1000,
-  "widths": [
-   800,
-   1000
-  ]
- },
- "material": {
-  "width": 1536,
-  "height": 2048,
-  "widths": [
-   800,
-   1400,
-   1536
-  ]
- },
- "stockholm": {
-  "width": 1918,
-  "height": 2240,
-  "widths": [
-   800,
-   1400,
-   1918
-  ]
- },
- "verk-01": {
-  "width": 1824,
-  "height": 2360,
-  "widths": [
-   800,
-   1400,
-   1824
-  ]
- },
- "verk-02": {
-  "width": 1918,
-  "height": 2240,
-  "widths": [
-   800,
-   1400,
-   1918
-  ]
- },
- "verk-03": {
-  "width": 1434,
-  "height": 2400,
-  "widths": [
-   800,
-   1400,
-   1434
-  ]
- }
+  "hero": {
+    "width": 1800,
+    "height": 2400,
+    "widths": [
+      800,
+      1400,
+      1800
+    ]
+  },
+  "kufisk-skiss": {
+    "width": 1000,
+    "height": 1000,
+    "widths": [
+      800,
+      1000
+    ]
+  },
+  "material": {
+    "width": 1536,
+    "height": 2048,
+    "widths": [
+      800,
+      1400,
+      1536
+    ]
+  },
+  "stockholm": {
+    "width": 1918,
+    "height": 2240,
+    "widths": [
+      800,
+      1400,
+      1918
+    ]
+  },
+  "verk-01": {
+    "width": 1824,
+    "height": 2360,
+    "widths": [
+      800,
+      1400,
+      1824
+    ]
+  },
+  "verk-02": {
+    "width": 1918,
+    "height": 2240,
+    "widths": [
+      800,
+      1400,
+      1918
+    ]
+  },
+  "verk-03": {
+    "width": 1434,
+    "height": 2400,
+    "widths": [
+      800,
+      1400,
+      1434
+    ]
+  },
+  "workshop": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      1448
+    ],
+    "format": "webp"
+  }
 }
