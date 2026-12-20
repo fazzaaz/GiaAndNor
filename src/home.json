@@ -4,7 +4,7 @@
     { "type": "hero", "images": { "image": "hero", "image_2": "material" } },
     { "type": "selected-pieces", "images": { "image_1": "verk-01", "image_2": "verk-02", "image_3": "verk-03" } },
     { "type": "image-banner", "images": { "image": "stockholm" } },
-    { "type": "kufic-lettering", "images": { "image": "kufisk-skiss" } },
+    { "type": "kufic-lettering", "images": { "image": "workshop" } },
     { "type": "process" },
     { "type": "materials" },
     { "type": "practical-info" },
